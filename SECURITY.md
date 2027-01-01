@@ -2,10 +2,7 @@
 
 ## ⚠️ WARNING: API Keys Have Been Exposed
 
-This repository contains **hardcoded API keys** in previous commits that should be considered **exposed**:
-
-- Google CSE API Key: `AIzaSyAHccfDlj4_wb5-XnfviNrianyNkLaV1xI`
-- Google CSE CX: `f4e6d444f64204539`
+Earlier commits contain Google Custom Search credentials. Treat the exposed API key as compromised.
 
 ### 🛠️ Immediate Actions You Must Take:
 
